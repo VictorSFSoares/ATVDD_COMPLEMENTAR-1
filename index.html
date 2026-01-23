@@ -18,19 +18,20 @@
 
     <div class="content" style="text-align: center;">
 
-        <form action="Anonymous.html" onsubmit="return verificarSenha()">
+        <form onsubmit="return verificarSenha(event)">
 
             <h1 id="h1Title"><b>Anonymous</b></h1><br>
 
             <label id="lblSenha">Senha:</label><br>
-            <input id="senha" type="password" placeholder="digite sua senha"><br><br><br><br>
+            <input id="senha" type="password" placeholder="digite sua senha"><br>
+            <div id="mensagem"></div><br><br><br><br>
 
-            <button id="btnEntrar">Entrar</button>
+            <button id="btnEntrar" type="submit">Entrar</button>
 
         </form>
 
     </div>
 
 </body>
-
+<script src="script.js"></script>
 </html>

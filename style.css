@@ -33,3 +33,22 @@ body{
     border-radius: 10px;
 
 }
+
+#mensagem{
+
+    font-weight: bold;
+    margin-top: 10px;
+    
+}
+
+.sucesso{
+
+    color: rgb(21, 206, 21);
+
+}
+
+.erro{
+
+    color: red;
+
+}
