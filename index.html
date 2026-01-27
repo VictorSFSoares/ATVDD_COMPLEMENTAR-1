@@ -4,15 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anonymous login</title>
+    <title>Anonymous.ID login</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="bodyIndex">
 
     <div class="content" style="width: 100%; text-align: center;">
 
-        <img src="logo.png" width="400px"><br>
+        <img src="Logo Anonymous.ID.png" width="400px">
+        <h1 id="h1Title"><b>Anonymous.ID</b></h1><br>
 
     </div>
 
@@ -20,10 +21,8 @@
 
         <form onsubmit="return verificarSenha(event)">
 
-            <h1 id="h1Title"><b>Anonymous</b></h1><br>
-
             <label id="lblSenha">Senha:</label><br>
-            <input id="senha" type="password" placeholder="digite sua senha"><br>
+            <input id="senha" type="password" placeholder="digite sua senha..."><br>
             <div id="mensagem"></div><br><br><br><br>
 
             <button id="btnEntrar" type="submit">Entrar</button>
@@ -31,6 +30,9 @@
         </form>
 
     </div>
+
+    <div class="glitch glitch-top-left"></div>
+    <div class="glitch glitch-bottom-right"></div>
 
 </body>
 <script src="script.js"></script>
