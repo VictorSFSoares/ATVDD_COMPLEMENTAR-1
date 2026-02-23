@@ -14,7 +14,6 @@ function verificarSenha(event) {
         setTimeout(function () {
             window.location.href = "Anonymous.html";
         }, 5000);
-
     }
 
     else {
@@ -22,5 +21,40 @@ function verificarSenha(event) {
         msg.textContent = "Senha incorreta, tente novamente.";
     }
 }
-
 // NÃO usei return aqui, senão o setTimeout não roda antes do redirecionamento
+
+function createGlitch(container) {
+  const block = document.createElement("div");
+
+  block.style.position = "absolute";
+  block.style.height = Math.random() * 12 + 2 + "px";
+  block.style.width = Math.random() * 250 + 50 + "px";
+
+  block.style.background =
+    Math.random() > 0.5 ? "#000" : "#fff";
+
+  block.style.top = Math.random() * 100 + "%";
+  block.style.left = Math.random() * 100 + "%";
+
+  block.style.transform =
+    `rotate(${Math.random()*8 - 4}deg)
+     translateX(${Math.random()*40 - 20}px)`;
+
+  block.style.opacity = Math.random() * 0.9;
+
+  container.appendChild(block);
+
+  setTimeout(() => {
+    block.remove();
+  }, Math.random() * 200 + 80);
+}
+
+setInterval(() => {
+  document.querySelectorAll(".glitch-corner")
+    .forEach(container => {
+      let intensity = Math.floor(Math.random() * 15);
+      for (let i = 0; i < intensity; i++) {
+        createGlitch(container);
+      }
+    });
+}, 180);
